@@ -1,3 +1,3 @@
 
-https://github.com/a616567126/GPT-WEB-JAVA/assets/43660702/64b4e8f6-f89f-45c2-b77f-f1cb502a2cb9
+https://github.com/a616567126/GPT-WEB-JAVA/assets/43660702/8997ab21-6d7a-4cb7-ade4-f740df42f6e3
 
